@@ -1,0 +1,6 @@
+venv/
+.venv/
+creditcard.csv
+__pycache__/
+*.pyc
+.env
